@@ -1,0 +1,10 @@
+l=[10,20,30,40,4,5,6,7,8]
+print(l)
+l.insert(2,70)
+print(l)
+print(l)
+l.reverse()
+print(l)
+print(sum(l))
+p=(2,3,4,5,6,7,8,9)
+print(list(p))
